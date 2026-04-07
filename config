@@ -1,8 +1,8 @@
 # ---------------------------------------
-# CYBRboat    newsboat theme (part of cybrland)
-# Project:    https://github.com/scherrer-txt/cybrland
-# Author:     scherrer-txt   |   License:     GPL-3
-# Source:     ~/.newsboat/config
+# cybr-newsboat  lucid theme for newsboat
+# Project:       https://github.com/cybrcore/cybr-newsboat
+# Author:        scherrer-txt   |   License:     GPL-3.0
+# Source:        ~/.newsboat/config
 # ---------------------------------------
 
 browser firefox
