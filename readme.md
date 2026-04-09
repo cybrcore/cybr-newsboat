@@ -20,7 +20,7 @@ unzip GeistMono.zip -d ~/.local/share/fonts/GeistMono
 fc-cache -fv
 ```
 - Make sure newsboat is installed: `sudo pacman -S newsboat`
-- See [Installation Guide](https://github.com/cybrcore/cybrland/blob/main/INSTALL.md) if you`re coming from [cybr-hyprland](https://github.com/cybrcore/cybrland) and haven't set up prerequisites yet
+- See [Installation Guide](https://github.com/cybrcore/cybrdots/blob/main/INSTALL.md) if you're coming from [cybr-hyprland](https://github.com/cybrcore/cybr-hyprland) and haven't set up prerequisites yet
 - [newsboat Github](https://github.com/newsboat/newsboat) | [Arch wiki](https://wiki.archlinux.org/title/Newsboat)
 
 ## 1. Create config file
