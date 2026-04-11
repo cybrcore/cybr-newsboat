@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/cybrcore/cybrcore/refs/heads/main/assets/repo-banners/cybr-newsboat-banner.png" height=200px/>
+<img src="https://raw.githubusercontent.com/cybrcore/cybrcore/refs/heads/main/assets/repo-banners/cybr-newsboat-banner-top.png"/>
 
 # Showcase
 <img src="https://raw.githubusercontent.com/cybrcore/cybrcore/refs/heads/main/assets/showcase/cybr-newsboat.png"/>
@@ -29,7 +29,7 @@ fc-cache -fv
 $EDITOR ~/.newsboat/config
 ```
 
-## 2. Insert [config.newsboat](../newsboat/config)
+## 2. Insert [config.newsboat](../newsboat/config) inside the config file
 
 ## 3. Create url file
 
